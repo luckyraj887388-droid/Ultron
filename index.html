@@ -30,11 +30,11 @@
       </div>
     </section>
     <section class="panel command-center" aria-label="Multilingual assistant command center">
-      <div class="panel-heading"><span class="icon">✧</span><h2>Ask Ultron</h2><span class="language-badge" id="languageLabel">English</span></div>
-      <div class="command-row"><select id="languageSelect" aria-label="Assistant language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="hinglish">Hinglish</option></select><input id="commandInput" autocomplete="off" placeholder="Try: add task buy milk / note meeting at 5 / calculate 25 * 4" /><button id="voiceBtn" title="Use voice input">🎙</button><button id="sendBtn">Send</button></div>
-      <p class="command-hint" id="commandHint">Commands: help, note, task, list tasks, calculate, timer, search, time, clear notes.</p>
+      <div class="panel-heading"><span class="icon">✧</span><h2>Ask Ultron</h2><span class="wake-status" id="wakeStatus"><i></i> Wake mode off</span><span class="language-badge" id="languageLabel">English</span></div>
+      <div class="command-row"><select id="languageSelect" aria-label="Assistant language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="hinglish">Hinglish</option></select><input id="commandInput" autocomplete="off" placeholder="Try: hey ultron, set an alarm for 4 o'clock" /><button id="voiceBtn" title="Use voice input">🎙</button><button id="sendBtn">Send</button></div>
+      <p class="command-hint" id="commandHint">Commands: help, note, task, calculate, timer, alarm, temperature, search, time.</p>
       <div class="assistant-output" id="assistantOutput">Ready. Ask me in English, हिन्दी, or Hinglish.</div>
-      <div class="tool-grid"><button data-tool="notes">📝 Notes <b id="noteCount">0</b></button><button data-tool="tasks">✓ Tasks <b id="taskCount">0</b></button><button data-tool="calculator">▣ Calculator</button><button data-tool="timer">◷ Timer</button></div>
+      <div class="tool-grid"><button data-tool="notes">📝 Notes <b id="noteCount">0</b></button><button data-tool="tasks">✓ Tasks <b id="taskCount">0</b></button><button data-tool="calculator">▣ Calculator</button><button data-tool="timer">◷ Timer</button><button id="wakeBtn" data-tool="wake">◉ Start “Hey Ultron”</button><button id="weatherBtn" data-tool="weather">☼ Get temperature</button></div>
     </section>
     <footer><span>▂▅▇</span><div class="footer-line"></div><p>✦ &nbsp; Powered by Luci AI &nbsp; ✦</p><small>Dream Big • Stay Focused • Be Productive ♡</small></footer>
   </main>
