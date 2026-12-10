@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ultron personal AI assistant dashboard prototype." />
+  <title>Ultron — Personal AI Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="dashboard-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><strong>Luci <em>AI</em></strong><small>Your Personal AI Assistant</small></div></div>
+      <div class="tagline">Always here. Just for you. ♡</div>
+      <div class="window-controls" aria-label="Window controls"><button aria-label="Minimize">−</button><button aria-label="Maximize">□</button><button aria-label="Close">×</button></div>
+    </header>
+
+    <section class="grid-layout">
+      <div class="left-column">
+        <article class="panel greeting-panel"><div class="avatar-ring" aria-hidden="true"></div><div><h1>Hello, Lucky Raj!</h1><p>How can I help you today?</p></div><span class="chevron">›</span></article>
+        <article class="panel status-panel"><div class="panel-heading"><span class="icon pulse">⌁</span><h2>System Status</h2><span class="online"><i></i> Online</span></div><div class="meter-row"><span>▣</span><label>CPU Usage</label><b>18%</b><div class="meter"><i style="width:18%"></i></div></div><div class="meter-row"><span>▤</span><label>RAM Usage</label><b>52%</b><div class="meter"><i style="width:52%"></i></div></div><div class="meter-row"><span>◉</span><label>Storage</label><b>67%</b><div class="meter"><i style="width:67%"></i></div></div></article>
+        <article class="panel actions-panel"><div class="panel-heading"><span class="icon">ϟ</span><h2>Quick Actions</h2><span class="dots">•••</span></div><div class="action-grid"><button data-action="Search"><span>⌕</span><small>Search<br>Web</small></button><button data-action="Music"><span>♪</span><small>Play<br>Music</small></button><button data-action="Apps"><span>▪▪<br>▪▪</span><small>Open<br>Apps</small></button><button id="themeToggle" data-action="Dark Mode"><span>☾</span><small>Dark<br>Mode</small></button></div></article>
+      </div>
+
+      <div class="orb-column"><div class="orb-wrap"><div class="particle-orbit orbit-one"></div><div class="particle-orbit orbit-two"></div><div class="orb-core"></div></div><div class="transport"><button id="muteBtn"><span>♩̸</span>Mute</button><button id="stopBtn"><span>■</span>Stop</button><button id="pauseBtn" class="active"><span>Ⅱ</span><small>Pause</small></button><button><span>▶|</span>Next</button><button id="settingsBtn"><span>⚙</span>Settings</button></div></div>
+
+      <div class="right-column">
+        <article class="panel info-panel"><div class="panel-heading"><span class="icon">♧</span><h2>AI Info</h2><span class="spark">✦</span></div><dl><div><dt>Model</dt><dd>Luci AI v2.0</dd></div><div><dt>Provider</dt><dd>OpenAI</dd></div><div><dt>Uptime</dt><dd>24h 37m</dd></div><div><dt>Language</dt><dd>English (IN)</dd></div></dl><div class="wave"></div></article>
+        <article class="panel today-panel"><div class="panel-heading"><span class="icon">▣</span><h2>Today's Info</h2></div><h3>Tue, Dec 10, 2026</h3><hr /><div class="fact"><span>☼</span><label>Weather</label><b>18°C • Clear</b></div><div class="fact"><span>⌖</span><label>Location</label><b>Darbhanga, BR</b></div><div class="fact"><span>◷</span><label>Time</label><b id="clock">10:24 AM</b></div></article>
+      </div>
+    </section>
+    <footer><span>▂▅▇</span><div class="footer-line"></div><p>✦ &nbsp; Powered by Luci AI &nbsp; ✦</p><small>Dream Big • Stay Focused • Be Productive ♡</small></footer>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
