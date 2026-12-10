@@ -18,5 +18,19 @@ Then visit `http://localhost:8000`.
 - Mute, stop, pause/resume, settings, and theme controls
 - Live local time display
 - Responsive layout for desktop and mobile screens
+- English, Hindi, and Hinglish command modes
+- Text commands plus browser voice input and spoken responses when supported
+- Persistent local notes and tasks using browser storage
+- Calculator, countdown timers, web search, task listing, and note clearing
 
-This is a frontend prototype. Real assistant actions, authentication, provider APIs, and system telemetry are intentionally not connected yet.
+Try commands such as:
+
+- `add task buy milk`
+- `note meeting at 5 PM`
+- `calculate 25 * 4`
+- `timer 5 minutes`
+- `मदद` or `help`
+- `task add karo doodh lana`
+- `नोट कल डॉक्टर से बात करनी है`
+
+The app is intentionally client-side so it works from the public preview without API keys. Notes and tasks stay in the browser where the dashboard is opened. Real assistant actions, authentication, provider APIs, and system telemetry are not connected yet.

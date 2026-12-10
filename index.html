@@ -29,6 +29,13 @@
         <article class="panel today-panel"><div class="panel-heading"><span class="icon">▣</span><h2>Today's Info</h2></div><h3>Tue, Dec 10, 2026</h3><hr /><div class="fact"><span>☼</span><label>Weather</label><b>18°C • Clear</b></div><div class="fact"><span>⌖</span><label>Location</label><b>Darbhanga, BR</b></div><div class="fact"><span>◷</span><label>Time</label><b id="clock">10:24 AM</b></div></article>
       </div>
     </section>
+    <section class="panel command-center" aria-label="Multilingual assistant command center">
+      <div class="panel-heading"><span class="icon">✧</span><h2>Ask Ultron</h2><span class="language-badge" id="languageLabel">English</span></div>
+      <div class="command-row"><select id="languageSelect" aria-label="Assistant language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="hinglish">Hinglish</option></select><input id="commandInput" autocomplete="off" placeholder="Try: add task buy milk / note meeting at 5 / calculate 25 * 4" /><button id="voiceBtn" title="Use voice input">🎙</button><button id="sendBtn">Send</button></div>
+      <p class="command-hint" id="commandHint">Commands: help, note, task, list tasks, calculate, timer, search, time, clear notes.</p>
+      <div class="assistant-output" id="assistantOutput">Ready. Ask me in English, हिन्दी, or Hinglish.</div>
+      <div class="tool-grid"><button data-tool="notes">📝 Notes <b id="noteCount">0</b></button><button data-tool="tasks">✓ Tasks <b id="taskCount">0</b></button><button data-tool="calculator">▣ Calculator</button><button data-tool="timer">◷ Timer</button></div>
+    </section>
     <footer><span>▂▅▇</span><div class="footer-line"></div><p>✦ &nbsp; Powered by Luci AI &nbsp; ✦</p><small>Dream Big • Stay Focused • Be Productive ♡</small></footer>
   </main>
   <div id="toast" role="status" aria-live="polite"></div>
