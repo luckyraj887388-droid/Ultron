@@ -12,6 +12,8 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
+`standalone.html` is a self-contained build with the current CSS and JavaScript embedded. It is useful for simple static hosting and preview services that cache separate assets.
+
 ## Included interactions
 
 - Quick-action toast feedback
